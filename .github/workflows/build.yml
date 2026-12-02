@@ -1,10 +1,14 @@
-name: Lint & build
+name: Lint, build & release
 
+# Every push to main: lint + build the zips.
+# If any package version is higher than in the latest GitHub release, publish a new release
+# (zips + manifest.json). WordPress sites then show the update under Dashboard > Updates.
 on:
   push:
     branches: [main]
     tags: ['v*']
   pull_request:
+  workflow_dispatch:
 
 jobs:
   build:
@@ -18,7 +22,7 @@ jobs:
           php-version: '8.2'
           tools: none
       - name: PHP syntax check
-        run: find theme plugins -name '*.php' -print0 | xargs -0 -n1 php -l
+        run: find theme plugins shared -name '*.php' -print0 | xargs -0 -n1 php -l
       - name: JS syntax check
         run: for f in $(find theme plugins -name '*.js'); do node --check "$f"; done
       - name: Build zips + manifest
@@ -31,11 +35,36 @@ jobs:
           path: |
             dist/*.zip
             dist/manifest.json
-      - name: Publish release (tags only) - WordPress sites see the update from this
-        if: startsWith(github.ref, 'refs/tags/v')
+
+      - name: Any version higher than the latest release?
+        id: check
+        if: github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download --repo "$GITHUB_REPOSITORY" --pattern manifest.json --output /tmp/latest.json 2>/dev/null || echo '{"packages":{}}' > /tmp/latest.json
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          def key(v): return [int(x) if x.isdigit() else x for x in v.replace('-', '.').split('.')]
+          new = json.load(open('dist/manifest.json'))['packages']
+          old = json.load(open('/tmp/latest.json')).get('packages', {})
+          changed = [f"{s} {p['version']}" for s, p in new.items() if s not in old or key(p['version']) > key(old[s]['version'])]
+          print('release=' + ('true' if changed else 'false'))
+          print('summary=' + (', '.join(changed) or 'none'))
+          PY
+
+      - name: Publish release
+        if: github.event_name != 'pull_request' && (steps.check.outputs.release == 'true' || startsWith(github.ref, 'refs/tags/v'))
         uses: softprops/action-gh-release@v2
         with:
-          generate_release_notes: true
+          tag_name: ${{ startsWith(github.ref, 'refs/tags/v') && github.ref_name || format('release-{0}', github.run_number) }}
+          target_commitish: ${{ github.sha }}
+          name: ${{ format('Sugar & Sass update — {0}', steps.check.outputs.summary) }}
+          body: |
+            Updated: ${{ steps.check.outputs.summary }}
+
+            Install on the site: Dashboard › Updates › Check again › Update.
+            See CHANGELOG.md for details.
           make_latest: true
           files: |
             dist/*.zip

@@ -24,9 +24,9 @@ After that, never upload zips again: updates come through WordPress.
 
 1. Make changes, then bump the `Version:` header of each package you changed
    (theme `style.css`, plugin main file, plus `SAS_THEME_VERSION` / `VERSION` constants and enqueue versions).
-2. Run `./build.sh` (copies the shared updater into every package, checks everything builds), commit, push.
-3. Tag and push: `git tag v2.3.2 && git push origin v2.3.2`.
-   GitHub Actions publishes a Release with the zips + `manifest.json`.
+2. Run `./build.sh` (copies the shared updater into every package, checks everything builds), commit, push to `main`.
+3. GitHub Actions notices a version went up and publishes a Release with the zips + `manifest.json`
+   (no tagging needed; pushing a `v*` tag also forces a release). Pushes without a version bump don't release.
 4. On the site: **Dashboard › Updates** → *Check again* → select the Sugar & Sass items → *Update*.
    (Or enable *auto-updates* for them on the Plugins/Themes screens.) WordPress checks GitHub on its own about twice a day.
 
