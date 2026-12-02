@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Sugar & Sass Large Order Inquiries
  * Description: Secure large-order contact form, email notifications and a private follow-up dashboard.
- * Version: 1.2.1
+ * Version: 1.2.2
  * Requires at least: 6.0
  * Requires PHP: 7.4
  * Update URI: https://github.com/justthescript/SugarAndSass

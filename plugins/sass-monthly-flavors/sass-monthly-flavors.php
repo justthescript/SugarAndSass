@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Sugar & Sass Monthly Flavors
  * Description: Monthly flavor list (flyer image + text list) and a flavor photo gallery, managed from WordPress admin. Shortcodes: [sass_monthly_flavors], [sass_flavor_gallery].
- * Version: 1.0.1
+ * Version: 1.0.2
  * Update URI: https://github.com/justthescript/SugarAndSass
  * Author: OmniScripts, Inc.
  * Requires at least: 6.0
@@ -15,7 +15,7 @@ require_once __DIR__ . '/inc/class-sas-github-updater.php';
 final class SAS_Monthly_Flavors {
 	const OPT = 'sas_flavors_settings';
 	const RESOLVED = 'sas_flavors_resolved';
-	const VERSION = '1.0.1';
+	const VERSION = '1.0.2';
 
 	static function init() {
 		add_action('admin_menu', [__CLASS__, 'menu']);

@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-02 — updater fix: theme 2.3.3, Square Bridge 1.4.1, Monthly Flavors 1.0.2, Large Order Inquiries 1.2.2
+- **Fix:** Dashboard › Updates › "Check again" could keep showing "up to date" after a new release. WordPress skips a check made
+  within 60 seconds of the last one, and the updater cached the release manifest for 6 hours. Now "Check again" always refetches
+  and forces WordPress to re-check; the cache is 1 hour (2 minutes while the Updates screen is open).
+- Updater class renamed to `SAS_GitHub_Updater_2`; it unhooks the older v1 copy still shipped by not-yet-updated packages.
+
 ## 2026-12-02 — Square Bridge 1.4.0, theme 2.3.2
 - **Fix:** menu filter buttons disappeared when "Allowed categories" listed real categories (1.2.0 hid every allowed category).
   Filters now show the allowed categories, in the order typed in settings.

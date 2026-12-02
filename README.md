@@ -4,10 +4,10 @@ Theme and plugins for [eatsugarandsass.com](https://eatsugarandsass.com), the ci
 
 | Folder | What it is | Version |
 |---|---|---|
-| `theme/sugar-and-sass` | Custom theme: pages, hours, SEO/schema, owner photos | 2.3.2 |
-| `plugins/sass-monthly-flavors` | Monthly flavor list + flavor photo gallery, managed in **WP admin › Monthly Flavors** | 1.0.1 |
-| `plugins/sass-square-bridge` | Read-only Square catalog display + Square pickup ordering links | 1.4.0 |
-| `plugins/sass-large-order-inquiries` | Catering / large order inquiry form, private tracker, emails | 1.2.1 |
+| `theme/sugar-and-sass` | Custom theme: pages, hours, SEO/schema, owner photos | 2.3.3 |
+| `plugins/sass-monthly-flavors` | Monthly flavor list + flavor photo gallery, managed in **WP admin › Monthly Flavors** | 1.0.2 |
+| `plugins/sass-square-bridge` | Read-only Square catalog display + Square pickup ordering links | 1.4.1 |
+| `plugins/sass-large-order-inquiries` | Catering / large order inquiry form, private tracker, emails | 1.2.2 |
 
 Each folder has its own `README.txt` with setup details.
 
@@ -35,7 +35,7 @@ after saving Monthly Flavors and after saving Bakery Details in the Customizer.
 
 **How the updater works:** each package has `Update URI: https://github.com/justthescript/SugarAndSass` and ships
 `inc/class-sas-github-updater.php` (edit the master copy in `shared/`). It reads
-`releases/latest/download/manifest.json` (cached 6 h) through WordPress's built-in `update_plugins_github.com` /
+`releases/latest/download/manifest.json` (cached 1 h; "Check again" always refetches) through WordPress's built-in `update_plugins_github.com` /
 `update_themes_github.com` hooks and downloads the zip from the same release. No tokens or server access needed
 because the repo is public. If the repo is ever made private, the updater will need a token.
 
