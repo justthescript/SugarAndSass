@@ -1,6 +1,9 @@
 <?php
 if (!defined('ABSPATH')) exit;
-define('SAS_THEME_VERSION', '2.3.0');
+define('SAS_THEME_VERSION', '2.3.1');
+require_once __DIR__ . '/inc/class-sas-github-updater.php';
+// Purge LiteSpeed Cache when Bakery Details (hours, links, photos) are saved.
+add_action('customize_save_after', function () { do_action('litespeed_purge_all'); });
 
 /* -------------------------------------------------------------------------
  * Setup & assets

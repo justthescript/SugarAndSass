@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-02 — v2.3.1: updates from GitHub (theme 2.3.1, Monthly Flavors 1.0.1, Square Bridge 1.3.1, Large Order Inquiries 1.2.1)
+- All packages now update from GitHub Releases through WordPress's normal Dashboard › Updates screen (shared updater in `shared/`).
+- LiteSpeed Cache purged automatically after updates, after saving Monthly Flavors and after saving Bakery Details.
+- Theme now requires WordPress 6.1+ (needed for theme update headers).
+
 ## 2026-12-02 — Theme 2.3.0, Monthly Flavors 1.0.0, Square Bridge 1.3.0, Large Order Inquiries 1.2.0
 - New **Monthly Flavors** plugin: admin screen for the monthly flavor list picture, typed flavor list, "also available", optional link button, and a sortable flavor photo gallery. Automatic photo cards for this month's flavors, lightbox for the flyer, Dashboard reminder when the month rolls over.
 - Theme: owner photos throughout (hero, About, Order, Catering, Hours & Location, 404); monthly flavors on Home and Specials; flavor lookbook on Menu; homepage Square sections hidden until the catalog is live.

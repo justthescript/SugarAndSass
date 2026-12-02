@@ -21,14 +21,22 @@ jobs:
         run: find theme plugins -name '*.php' -print0 | xargs -0 -n1 php -l
       - name: JS syntax check
         run: for f in $(find theme plugins -name '*.js'); do node --check "$f"; done
-      - name: Build zips
+      - name: Build zips + manifest
         run: ./build.sh
+      - name: Updater copies match shared/ (run ./build.sh and commit if this fails)
+        run: git diff --exit-code -- theme plugins
       - uses: actions/upload-artifact@v4
         with:
           name: sugar-and-sass-install-zips
-          path: dist/*.zip
-      - name: Attach zips to release (tags only)
+          path: |
+            dist/*.zip
+            dist/manifest.json
+      - name: Publish release (tags only) - WordPress sites see the update from this
         if: startsWith(github.ref, 'refs/tags/v')
         uses: softprops/action-gh-release@v2
         with:
-          files: dist/*.zip
+          generate_release_notes: true
+          make_latest: true
+          files: |
+            dist/*.zip
+            dist/manifest.json

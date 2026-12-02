@@ -1,4 +1,6 @@
-SUGAR & SASS WORDPRESS THEME v2.3.0
+SUGAR & SASS WORDPRESS THEME v2.3.1
+
+NEW IN 2.3.1: updates install from GitHub via Dashboard > Updates (see repo README). Requires WordPress 6.1+.
 
 NEW IN 2.3
 - Owner photos used across the site (from Media Library, uploads/2026/12) with responsive image sizes:

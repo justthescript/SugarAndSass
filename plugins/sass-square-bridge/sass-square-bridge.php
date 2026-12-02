@@ -2,15 +2,17 @@
 /**
  * Plugin Name: Sugar & Sass Square Bridge
  * Description: Read-only Square catalog display and hosted pickup ordering for Sugar & Sass.
- * Version: 1.3.0
+ * Version: 1.3.1
+ * Update URI: https://github.com/justthescript/SugarAndSass
  * Requires at least: 6.2
  * Requires PHP: 7.4
  */
 if (!defined('ABSPATH')) exit;
+require_once __DIR__ . '/inc/class-sas-github-updater.php';
 final class SAS_Square_Bridge {
  const OPT='sas_square_settings'; const CACHE='sas_square_catalog'; const EVENT='sas_square_refresh';
  static function settings(){return wp_parse_args(get_option(self::OPT,[]),['pickup'=>'','location'=>'','sandbox'=>0,'enabled'=>0,'auto_approved'=>0,'include_categories'=>'','featured_category'=>'Featured','seasonal_category'=>'Seasonal']);}
- static function init(){add_action('admin_menu',[__CLASS__,'menu']);add_action('admin_post_sas_square_save',[__CLASS__,'save']);add_action('admin_post_sas_square_sync',[__CLASS__,'manual']);add_action(self::EVENT,[__CLASS__,'sync']);add_filter('cron_schedules',[__CLASS__,'interval']);add_action('init',[__CLASS__,'schedule']);add_action('init',[__CLASS__,'shortcodes'],99);add_action('wp_enqueue_scripts',function(){wp_enqueue_script('sas-square-filters',plugins_url('filters.js',__FILE__),[],'1.3.0',true);wp_enqueue_style('sas-square-style',plugins_url('style.css',__FILE__),[],'1.3.0');});}
+ static function init(){add_action('admin_menu',[__CLASS__,'menu']);add_action('admin_post_sas_square_save',[__CLASS__,'save']);add_action('admin_post_sas_square_sync',[__CLASS__,'manual']);add_action(self::EVENT,[__CLASS__,'sync']);add_filter('cron_schedules',[__CLASS__,'interval']);add_action('init',[__CLASS__,'schedule']);add_action('init',[__CLASS__,'shortcodes'],99);add_action('wp_enqueue_scripts',function(){wp_enqueue_script('sas-square-filters',plugins_url('filters.js',__FILE__),[],'1.3.1',true);wp_enqueue_style('sas-square-style',plugins_url('style.css',__FILE__),[],'1.3.1');});}
  static function interval($s){$s['sas_15min']=['interval'=>900,'display'=>'Every 15 minutes'];return $s;}
  static function schedule(){if(self::settings()['enabled']&&!wp_next_scheduled(self::EVENT))wp_schedule_event(time()+60,'sas_15min',self::EVENT);}
  static function deactivate(){wp_clear_scheduled_hook(self::EVENT);}
