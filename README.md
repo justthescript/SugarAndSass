@@ -4,9 +4,9 @@ Theme and plugins for [eatsugarandsass.com](https://eatsugarandsass.com), the ci
 
 | Folder | What it is | Version |
 |---|---|---|
-| `theme/sugar-and-sass` | Custom theme: pages, hours, SEO/schema, owner photos | 2.3.1 |
+| `theme/sugar-and-sass` | Custom theme: pages, hours, SEO/schema, owner photos | 2.3.2 |
 | `plugins/sass-monthly-flavors` | Monthly flavor list + flavor photo gallery, managed in **WP admin › Monthly Flavors** | 1.0.1 |
-| `plugins/sass-square-bridge` | Read-only Square catalog display + Square pickup ordering links | 1.3.1 |
+| `plugins/sass-square-bridge` | Read-only Square catalog display + Square pickup ordering links | 1.4.0 |
 | `plugins/sass-large-order-inquiries` | Catering / large order inquiry form, private tracker, emails | 1.2.1 |
 
 Each folder has its own `README.txt` with setup details.

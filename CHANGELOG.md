@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-02 — Square Bridge 1.4.0, theme 2.3.2
+- **Fix:** menu filter buttons disappeared when "Allowed categories" listed real categories (1.2.0 hid every allowed category).
+  Filters now show the allowed categories, in the order typed in settings.
+- New "Hidden categories" setting (default "Website Menu") for internal categories that should never show.
+- Category matching ignores capitals, spaces, hyphens and &/and ("Gluten Free" = "Gluten-Free").
+- Items in a Square subcategory count toward the parent category (re-sync to apply).
+- Homepage "Limited time" and Specials "Seasonal menu" sections hide themselves when there are no Seasonal items.
+- Our Story: Kathy's husband named (Chris).
+
 ## 2026-12-02 — v2.3.1: updates from GitHub (theme 2.3.1, Monthly Flavors 1.0.1, Square Bridge 1.3.1, Large Order Inquiries 1.2.1)
 - All packages now update from GitHub Releases through WordPress's normal Dashboard › Updates screen (shared updater in `shared/`).
 - LiteSpeed Cache purged automatically after updates, after saving Monthly Flavors and after saving Bakery Details.

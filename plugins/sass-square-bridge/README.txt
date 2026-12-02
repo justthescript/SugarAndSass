@@ -1,4 +1,6 @@
-Sugar & Sass Square Bridge 1.3.0
+Sugar & Sass Square Bridge 1.4.0
+
+CHANGES IN 1.4.0: Allowed categories now drive the filter buttons (in the order typed) instead of being hidden. New "Hidden categories" setting (default Website Menu). Tolerant category matching (case, spaces, hyphens, &/and). Subcategories count toward their parent (Sync now to apply). New shortcode option hide_empty="yes".
 
 CHANGES IN 1.3.0: Items without a Square photo use the matching flavor photo from the Monthly Flavors plugin gallery (filter: sas_square_fallback_image).
 
