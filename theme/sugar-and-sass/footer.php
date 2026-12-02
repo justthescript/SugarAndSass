@@ -1,0 +1,7 @@
+<footer class="site-footer"><div class="wrap footer-grid">
+<div><a class="footer-brand" href="<?php echo esc_url(home_url('/')); ?>">Sugar &amp; Sass</a><p>Creative cinnamon rolls and sweet treats in Crown Point, Indiana.</p><address><?php echo sas_address_html(); ?><br><a href="<?php echo esc_attr(sas_tel()); ?>"><?php echo esc_html(sas_phone()); ?></a></address><?php sas_social_links('social-links footer-social'); ?></div>
+<div><h2>Hours</h2><?php sas_hours_table('hours hours-compact'); ?></div>
+<div><h2>Explore</h2><a href="<?php echo esc_url(sas_page_url('menu')); ?>">Bakery menu</a><a href="<?php echo esc_url(sas_page_url('specials')); ?>">Seasonal specials</a><a href="<?php echo esc_url(sas_page_url('large-orders')); ?>">Catering &amp; large orders</a><a href="<?php echo esc_url(sas_page_url('about')); ?>">Our story</a><a href="<?php echo esc_url(sas_page_url('visit')); ?>">Hours &amp; directions</a><a href="<?php echo esc_url(sas_page_url('faq')); ?>">FAQ</a></div>
+<div><h2>Ready for something sweet?</h2><p>Order ahead for pickup, or get it delivered with DoorDash.</p><?php sas_order_buttons(); ?></div>
+</div><div class="footer-bottom wrap"><span>© <?php echo esc_html(wp_date('Y')); ?> Sugar &amp; Sass. All rights reserved.</span><?php if (function_exists('get_the_privacy_policy_link') && get_privacy_policy_url()) echo '<span>' . get_the_privacy_policy_link() . '</span>'; ?></div></footer>
+<?php wp_footer(); ?></body></html>

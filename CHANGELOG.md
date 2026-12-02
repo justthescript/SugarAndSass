@@ -1,0 +1,12 @@
+# Changelog
+
+## 2026-12-02 — Theme 2.3.0, Monthly Flavors 1.0.0, Square Bridge 1.3.0, Large Order Inquiries 1.2.0
+- New **Monthly Flavors** plugin: admin screen for the monthly flavor list picture, typed flavor list, "also available", optional link button, and a sortable flavor photo gallery. Automatic photo cards for this month's flavors, lightbox for the flyer, Dashboard reminder when the month rolls over.
+- Theme: owner photos throughout (hero, About, Order, Catering, Hours & Location, 404); monthly flavors on Home and Specials; flavor lookbook on Menu; homepage Square sections hidden until the catalog is live.
+- Square Bridge: items without a Square photo fall back to the matching flavor gallery photo.
+- Inquiries: notification email no longer hard-coded (repo is public). Set it in Large Orders › Settings after updating.
+
+## 2026-11-24 — Theme 2.2.0, Square Bridge 1.2.0, Large Order Inquiries 1.1.0
+- Hours, open-now badge, Bakery Details customizer settings, richer schema (hours, social, menu, FAQ), DoorDash naming, copy cleanup, catering rename, footer hours/social/privacy.
+- Square Bridge: internal categories hidden from customers.
+- Inquiries: settings page, customer confirmation email, minimum notice, rate-limit message.
