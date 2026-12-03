@@ -4,9 +4,10 @@ Theme and plugins for [eatsugarandsass.com](https://eatsugarandsass.com), the ci
 
 | Folder | What it is | Version |
 |---|---|---|
-| `theme/sugar-and-sass` | Custom theme: pages, hours, SEO/schema, owner photos | 2.3.3 |
+| `theme/sugar-and-sass` | Custom theme: pages, hours, SEO/schema, owner photos | 2.3.4 |
 | `plugins/sass-monthly-flavors` | Monthly flavor list + flavor photo gallery, managed in **WP admin › Monthly Flavors** | 1.0.2 |
 | `plugins/sass-square-bridge` | Read-only Square catalog display + Square pickup ordering links | 1.4.1 |
+| `plugins/sass-insights` | Cookie-free visitor tracking (site + Square store), Square online orders & abandoned carts, **WP admin › Insights** dashboard | 1.0.0 |
 | `plugins/sass-large-order-inquiries` | Catering / large order inquiry form, private tracker, emails | 1.2.2 |
 
 Each folder has its own `README.txt` with setup details.
@@ -49,6 +50,7 @@ The homepage and Specials page update right away. A reminder shows on the Dashbo
 - Contact info, hours, ordering links, social links, hero photo: **Appearance › Customize › Bakery Details**
 - Square connection: **Settings › Square Integration**
 - Catering inquiry email + options: **Large Orders › Settings**
+- Visitor + order dashboard, Square snippet, tracking settings: **Insights**
 - Page photos: `sas_photo('File.jpg', 'alt text')` calls in `theme/sugar-and-sass/page-*.php` (files from `wp-content/uploads/2026/12/`)
 
 ## Development notes

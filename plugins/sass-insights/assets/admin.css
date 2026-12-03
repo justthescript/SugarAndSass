@@ -1,0 +1,50 @@
+.sasi{--sasi-ink:#1d2327;--sasi-muted:#646970;--sasi-line:#e6e2de;--sasi-series:#8a294d;--sasi-good:#007a3d;--sasi-bad:#b32d2e;--sasi-card:#fff}
+.sasi .nav-tab-wrapper{margin-bottom:16px}
+.sasi-toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin:8px 0 4px}
+.sasi-ranges{display:flex;gap:6px}
+.sasi-sync{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.sasi-sync form{margin:0}
+.sasi-sync-status{color:var(--sasi-muted);font-size:13px}.sasi-sync-status.is-err{color:var(--sasi-bad)}
+.sasi-period{color:var(--sasi-muted);margin:4px 0 14px}
+.sasi-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;margin-bottom:16px}
+.sasi-tiles-sm{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.sasi-tile{background:var(--sasi-card);border:1px solid var(--sasi-line);border-radius:8px;padding:14px 16px}
+.sasi-tile-label{font-size:13px;color:var(--sasi-muted);display:flex;align-items:center;gap:6px}
+.sasi-tile-value{font-size:26px;font-weight:600;color:var(--sasi-ink);line-height:1.25;margin-top:4px;font-variant-numeric:tabular-nums}
+.sasi-tiles-sm .sasi-tile{padding:10px 12px}.sasi-tiles-sm .sasi-tile-value{font-size:20px}
+.sasi-delta{display:block;font-size:12px;color:var(--sasi-muted);margin-top:4px}
+.sasi-delta.is-good{color:var(--sasi-good)}.sasi-delta.is-bad{color:var(--sasi-bad)}
+.sasi-hint{display:inline-grid;place-items:center;width:16px;height:16px;border-radius:50%;border:1px solid #c3c4c7;font-size:11px;cursor:help;color:var(--sasi-muted)}
+.sasi-card{background:var(--sasi-card);border:1px solid var(--sasi-line);border-radius:8px;padding:6px 18px 16px;margin-bottom:16px}
+.sasi-card h3{margin:14px 0 10px;font-size:14px}.sasi-card h2{margin-top:14px}
+.sasi-sub,.sasi-note,.sasi-empty{color:var(--sasi-muted);margin:0 0 12px}
+.sasi-funnel{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.sasi-funnel li{display:grid;grid-template-columns:200px 1fr 190px;gap:12px;align-items:center;margin:0}
+.sasi-f-label{color:var(--sasi-ink)}
+.sasi-f-track{height:18px;display:block}
+.sasi-f-bar{display:block;height:18px;max-height:24px;background:var(--sasi-series);border-radius:0 4px 4px 0;min-width:0}
+.sasi-f-val{font-variant-numeric:tabular-nums}.sasi-f-val strong{color:var(--sasi-ink)}.sasi-f-pct{color:var(--sasi-muted);font-size:12px;margin-left:6px}
+.sasi-grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.sasi-grid3{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:0 16px;align-items:start}
+.sasi-chart{margin:0 0 16px;background:var(--sasi-card);border:1px solid var(--sasi-line);border-radius:8px;padding:12px 16px}
+.sasi-chart-title{font-weight:600;color:var(--sasi-ink);margin-bottom:6px}
+.sasi-plot{position:relative}
+.sasi-plot svg{display:block;width:100%;height:210px;overflow:visible}
+.sasi-grid{stroke:var(--sasi-line);stroke-width:1;vector-effect:non-scaling-stroke}
+.sasi-axis{fill:var(--sasi-muted);font-size:11px;font-family:inherit}
+.sasi-bar{fill:var(--sasi-series)}
+.sasi-hit{fill:transparent;cursor:default;outline:none}
+.sasi-hit:hover,.sasi-hit:focus{fill:rgba(138,41,77,.08)}
+.sasi-tip{position:absolute;pointer-events:none;background:#fff;border:1px solid var(--sasi-line);box-shadow:0 4px 14px rgba(0,0,0,.12);border-radius:6px;padding:6px 10px;font-size:12px;white-space:nowrap;transform:translate(-50%,-100%);z-index:2}
+.sasi-tip strong{display:block;font-size:14px;color:var(--sasi-ink)}.sasi-tip span{color:var(--sasi-muted)}
+.sasi-table-view summary{cursor:pointer;color:var(--sasi-muted);font-size:12px;margin-top:6px}
+.sasi-table-view table{margin-top:8px;max-width:360px}
+.sasi-table td.num,.sasi-table th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.sasi-table td:first-child{word-break:break-word}
+.sasi-howto summary{cursor:pointer;font-weight:600;padding:10px 0}
+.sasi-howto li{margin-bottom:6px}
+.sasi-setup ol li,.sasi-setup ul li{margin-bottom:4px}
+.sasi-snippet{font-size:12px}
+.sasi-ok{color:var(--sasi-good);font-weight:600}.sasi-waiting{color:var(--sasi-muted)}
+.sasi-checks{list-style:none;margin-left:0}
+@media(max-width:1100px){.sasi-grid2{grid-template-columns:1fr}}
+@media(max-width:782px){.sasi-funnel li{grid-template-columns:1fr;gap:4px}}

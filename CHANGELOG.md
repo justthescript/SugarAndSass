@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-02 — Insights 1.0.0 (new), theme 2.3.4
+- New **Sugar & Sass Insights** plugin: cookie-free visitor tracking on the website (visitors, page views, sources, UTM campaigns,
+  devices, order/DoorDash/call/directions clicks); snippet for the Square Online store (visits, product views, add to cart,
+  checkout clicks); hourly read-only sync of Square orders (paid online orders, revenue, average order, top items, unpaid
+  "abandoned" carts, in-store kept separate); admin dashboard with KPIs vs previous period, visit-to-order funnel, daily charts
+  and tables; 7-day Dashboard widget; retention + privacy-policy text.
+- Theme: removed the homepage "A sweet reason to come back" (Seasonal) section, which duplicated "Find your next craving"
+  when items are in both Featured and Seasonal.
+
 ## 2026-12-02 — updater fix: theme 2.3.3, Square Bridge 1.4.1, Monthly Flavors 1.0.2, Large Order Inquiries 1.2.2
 - **Fix:** Dashboard › Updates › "Check again" could keep showing "up to date" after a new release. WordPress skips a check made
   within 60 seconds of the last one, and the updater cached the release manifest for 6 hours. Now "Check again" always refetches
