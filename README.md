@@ -57,4 +57,5 @@ The homepage and Specials page update right away. A reminder shows on the Dashbo
 
 - No build step for code; `build.sh` syncs the shared updater, zips folders and writes the manifest. CI runs `php -l`, `node --check` and checks the updater copies are in sync on every push.
 - Bump the `Version:` header (theme `style.css`, plugin main file) and the matching constant/enqueue version when you change CSS/JS so caches refresh.
-- Before launch: *Our Story* copy is still placeholder and needs owner approval.
+- *Our Story* copy is approved by the owners (Dec 2026).
+- Privacy Policy text lives in `theme/sugar-and-sass/page-privacy-policy.php`; update it if forms, tracking or third-party services change.

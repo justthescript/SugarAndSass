@@ -1,4 +1,8 @@
-SUGAR & SASS WORDPRESS THEME v2.3.1
+SUGAR & SASS WORDPRESS THEME v2.4.0
+
+NEW IN 2.4.0: Privacy Policy page at /privacy-policy/ (template page-privacy-policy.php). It is published and set in
+Settings > Privacy automatically the first time an administrator opens the dashboard after the update. The text is in
+the template, not the page editor; update it if forms, tracking or third-party services change.
 
 NEW IN 2.3.1: updates install from GitHub via Dashboard > Updates (see repo README). Requires WordPress 6.1+.
 
@@ -14,7 +18,7 @@ NEW IN 2.3
   so the homepage never shows empty "see the pickup menu" blocks.
 
 
-Pages: Home, Menu, Specials, Catering & Large Orders, Our Story, Hours & Location, Order Online, FAQ and 404.
+Pages: Home, Menu, Specials, Catering & Large Orders, Our Story, Hours & Location, Order Online, FAQ, Privacy Policy and 404.
 
 NEW IN 2.2
 - Appearance > Customize > Bakery Details: phone, address, Square pickup URL, DoorDash URL, Instagram, Facebook,
@@ -33,9 +37,7 @@ NEW IN 2.2
 - Removed unused assets/menu.js. Escape key closes the mobile menu.
 
 STILL TO DO BEFORE LAUNCH
-- Our Story is still CREATIVE PLACEHOLDER COPY. Get Kathy's approval / real story and a real photo before publishing.
 - Upload a 1200x630 JPG for "Social share image" for nicer Facebook/text previews (currently the Original roll photo).
-- Set a Privacy Policy page (Settings > Privacy) that covers catering inquiry data.
 - Set holiday hours via the announcement bar when needed.
 
 Requires companion plugins: Square Bridge v1.3.0, Large Order Inquiries v1.2.0, Monthly Flavors v1.0.0.

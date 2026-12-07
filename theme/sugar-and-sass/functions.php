@@ -1,6 +1,6 @@
 <?php
 if (!defined('ABSPATH')) exit;
-define('SAS_THEME_VERSION', '2.3.6');
+define('SAS_THEME_VERSION', '2.4.0');
 require_once __DIR__ . '/inc/class-sas-github-updater.php';
 // Purge LiteSpeed Cache when Bakery Details (hours, links, photos) are saved.
 add_action('customize_save_after', function () { do_action('litespeed_purge_all'); });
@@ -182,6 +182,7 @@ function sas_meta_map() {
 		'visit'        => ['Hours & Location | Sugar & Sass Bakery, Crown Point IN', 'Visit Sugar & Sass at 186 S West St, Crown Point, IN 46307. Open 7 days: store hours, directions, phone and online ordering.'],
 		'order'        => ['Order Pickup or DoorDash Delivery | Sugar & Sass Crown Point', 'Order Sugar & Sass bakery treats in Crown Point, Indiana. Order ahead for pickup through Square or get delivery through DoorDash.'],
 		'faq'          => ['Bakery FAQ | Sugar & Sass Crown Point', 'Answers about Sugar & Sass hours, pickup orders, DoorDash delivery, seasonal flavors and catering in Crown Point, Indiana.'],
+		'privacy-policy' => ['Privacy Policy | Sugar & Sass Crown Point', 'How Sugar & Sass handles information from catering requests, website visits, online ordering and the embedded map.'],
 		'large-orders' => ['Catering & Large Bakery Orders | Sugar & Sass Crown Point', 'Cinnamon rolls and bakery treats for offices, parties and holiday gatherings in Crown Point and Northwest Indiana. Request a catering quote online.'],
 	];
 }
@@ -286,3 +287,25 @@ function sas_create_pages() {
 	}
 }
 add_action('after_switch_theme', 'sas_create_pages');
+
+// Privacy Policy: publish it at /privacy-policy/ and register it in Settings > Privacy (runs once, also after a theme update).
+// Reuses WordPress's own Privacy Policy draft when there is one. The text comes from page-privacy-policy.php.
+function sas_setup_privacy_page() {
+	if (get_option('sas_privacy_page_v1') || !current_user_can('manage_options')) return;
+	$id = (int) get_option('wp_page_for_privacy_policy');
+	$page = $id ? get_post($id) : null;
+	if (!$page || $page->post_type !== 'page' || $page->post_status === 'trash') $page = get_page_by_path('privacy-policy');
+	if ($page && $page->post_status === 'trash') $page = null;
+	$id = $page ? wp_update_post(['ID' => $page->ID, 'post_status' => 'publish', 'post_name' => 'privacy-policy', 'post_title' => 'Privacy Policy'])
+		: wp_insert_post(['post_type' => 'page', 'post_status' => 'publish', 'post_title' => 'Privacy Policy', 'post_name' => 'privacy-policy', 'post_content' => '']);
+	if (!$id || is_wp_error($id)) return;
+	update_option('wp_page_for_privacy_policy', (int) $id);
+	update_option('sas_privacy_page_v1', 1);
+}
+add_action('admin_init', 'sas_setup_privacy_page');
+add_action('after_switch_theme', 'sas_setup_privacy_page');
+// Use the theme's privacy template for whichever page is set as the Privacy Policy, even if its address changes.
+add_filter('page_template', function ($template) {
+	$pid = (int) get_option('wp_page_for_privacy_policy');
+	return ($pid && get_queried_object_id() === $pid) ? get_theme_file_path('page-privacy-policy.php') : $template;
+});
