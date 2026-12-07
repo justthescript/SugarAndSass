@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-07 — theme 2.3.5
+- Hours & Location: new "Map & drive times" section with the embedded Google Maps commutes map, below the address and hours.
+- New Customizer setting (Bakery Details › Map embed URL) to change the map or leave it blank to hide the section.
+
 ## 2026-12-02 — Insights 1.0.0 (new), theme 2.3.4
 - New **Sugar & Sass Insights** plugin: cookie-free visitor tracking on the website (visitors, page views, sources, UTM campaigns,
   devices, order/DoorDash/call/directions clicks); snippet for the Square Online store (visits, product views, add to cart,
