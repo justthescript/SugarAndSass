@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-07 — Ads & Tracking 1.0.0 (new), theme 2.5.0
+- New **Sugar & Sass Ads & Tracking** plugin (**Settings › Ads & Tracking**) for the ad agency's tracking: paste a Google Tag
+  Manager container ID (recommended), or GA4 / Google Ads (+ conversion labels) / Meta Pixel IDs directly. IDs are checked
+  for the right format. Nothing loads until an ID is entered.
+- Conversion events sent to Tag Manager's data layer, GA4/Google Ads and Meta: Order Pickup click (`begin_checkout` /
+  InitiateCheckout), DoorDash click (`order_doordash`), phone tap (`contact_call` / Contact), directions (`get_directions` /
+  FindLocation), catering request sent (`generate_lead` / Lead). The settings page has a table to send the agency.
+- Cookie banner with Google Consent Mode v2 (defaults denied; tags load only after consent). "Ask first" (default) or
+  "Notice with opt-out". Global Privacy Control = opt-out. Logged-in staff skipped by default.
+- Theme: Privacy Policy gets an "Advertising cookies" section and footer "Cookie choices" link only while the plugin is on
+  with an ID entered; the policy's "last updated" date follows the day ads were turned on.
+
 ## 2026-12-07 — theme 2.4.0
 - New **Privacy Policy** page at /privacy-policy/, written for what the site actually does: catering request form,
   cookie-free visit statistics (retention follows the Insights setting), Square/DoorDash ordering, the Google Maps embed,
