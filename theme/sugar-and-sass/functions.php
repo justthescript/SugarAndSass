@@ -1,6 +1,6 @@
 <?php
 if (!defined('ABSPATH')) exit;
-define('SAS_THEME_VERSION', '2.3.4');
+define('SAS_THEME_VERSION', '2.3.5');
 require_once __DIR__ . '/inc/class-sas-github-updater.php';
 // Purge LiteSpeed Cache when Bakery Details (hours, links, photos) are saved.
 add_action('customize_save_after', function () { do_action('litespeed_purge_all'); });
@@ -68,6 +68,7 @@ function sas_defaults() {
 		'sas_delivery_url' => 'https://sugarandsass46307.com/business/25112723?delivery=true',
 		'sas_instagram'    => 'https://www.instagram.com/rolls_n_mugs/',
 		'sas_facebook'     => 'https://www.facebook.com/sugarandsass',
+		'sas_map_embed_url' => 'https://storage.googleapis.com/maps-solutions-onl5zlw4ut/commutes/tnob/commutes.html',
 		'sas_hero_image'   => sas_upload_url('2026/12/Original.jpg'),
 		'sas_share_image'  => sas_upload_url('2026/12/Original.jpg'),
 		'sas_announcement' => '',
@@ -129,7 +130,7 @@ function sas_customize($wp) {
 		'sas_phone' => 'Phone', 'sas_street' => 'Street address', 'sas_city' => 'City', 'sas_region' => 'State', 'sas_zip' => 'ZIP',
 		'sas_announcement' => 'Announcement bar (leave blank to hide)',
 	];
-	$urls = ['sas_pickup_url' => 'Square pickup ordering URL', 'sas_delivery_url' => 'DoorDash delivery URL', 'sas_instagram' => 'Instagram URL', 'sas_facebook' => 'Facebook URL'];
+	$urls = ['sas_pickup_url' => 'Square pickup ordering URL', 'sas_delivery_url' => 'DoorDash delivery URL', 'sas_instagram' => 'Instagram URL', 'sas_facebook' => 'Facebook URL', 'sas_map_embed_url' => 'Map embed URL (Hours & Location page; leave blank to hide)'];
 	$d = sas_defaults();
 	foreach ($text as $k => $label) { $wp->add_setting($k, ['default' => $d[$k], 'sanitize_callback' => 'sanitize_text_field']); $wp->add_control($k, ['label' => $label, 'section' => 'sas_details', 'type' => 'text']); }
 	foreach ($urls as $k => $label) { $wp->add_setting($k, ['default' => $d[$k], 'sanitize_callback' => 'esc_url_raw']); $wp->add_control($k, ['label' => $label, 'section' => 'sas_details', 'type' => 'url']); }
