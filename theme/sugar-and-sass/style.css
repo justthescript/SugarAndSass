@@ -1,7 +1,7 @@
 /*
 Theme Name: Sugar and Sass
 Description: Production-ready Square-integrated Crown Point bakery website.
-Version: 2.3.5
+Version: 2.3.6
 Requires at least: 6.1
 Update URI: https://github.com/justthescript/SugarAndSass
 Requires PHP: 7.4
@@ -42,4 +42,4 @@ html{scroll-behavior:smooth}body{overflow-wrap:anywhere}body,button,input{font-f
 .visit-photo{margin:20px 0 8px;aspect-ratio:16/9;overflow:hidden;border-radius:18px;background:#f4d8d4}.visit-photo img{width:100%;height:100%;object-fit:cover;display:block}
 .lost-photo{max-width:260px;margin:0 auto 18px}.lost-photo img{width:100%;height:auto;border-radius:50%;aspect-ratio:1/1;object-fit:cover;display:block;background:#f4d8d4}
 .story-photo img,.hero-photo img{background:#f4d8d4}
-.visit-map{padding-top:0}.visit-map .map-frame{height:640px;border-radius:22px;overflow:hidden;border:1px solid #eadbd3;box-shadow:0 12px 28px #3622220a;background:#fdf0e9}.visit-map iframe{display:block;width:100%;height:100%;border:0}@media(max-width:800px){.visit-map .map-frame{height:560px;border-radius:16px}}
+.visit-map{padding-top:0}.visit-map .map-frame{height:450px;border-radius:22px;overflow:hidden;border:1px solid #eadbd3;box-shadow:0 12px 28px #3622220a;background:#fdf0e9}.visit-map iframe{display:block;width:100%;height:100%;border:0}@media(max-width:800px){.visit-map .map-frame{height:340px;border-radius:16px}}
