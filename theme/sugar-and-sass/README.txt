@@ -1,4 +1,8 @@
-SUGAR & SASS WORDPRESS THEME v2.4.0
+SUGAR & SASS WORDPRESS THEME v2.5.0
+
+NEW IN 2.5.0: when the Sugar & Sass Ads & Tracking plugin has an ID entered, the Privacy Policy adds an
+"Advertising cookies" section (naming Google and/or Meta), its "last updated" date follows, and the footer shows a
+"Cookie choices" link that reopens the cookie banner. Nothing changes while the plugin is off or empty.
 
 NEW IN 2.4.0: Privacy Policy page at /privacy-policy/ (template page-privacy-policy.php). It is published and set in
 Settings > Privacy automatically the first time an administrator opens the dashboard after the update. The text is in

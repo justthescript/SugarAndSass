@@ -1,0 +1,11 @@
+/* Sugar & Sass Ads & Tracking: cookie banner */
+.sas-ads-banner{position:fixed;z-index:9999;left:16px;right:16px;bottom:16px;max-width:760px;margin:0 auto;display:flex;align-items:center;gap:18px;padding:16px 20px;background:#fff;color:var(--ink,#362222);border:1px solid #e7d4ca;border-radius:16px;box-shadow:0 12px 36px #3622222e;font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+.sas-ads-banner p{margin:0;flex:1}
+.sas-ads-banner a{color:var(--berry,#8a294d);font-weight:700}
+.sas-ads-actions{display:flex;gap:8px;flex-shrink:0}
+.sas-ads-actions button{font-family:inherit;font-size:14px;font-weight:700;line-height:1;padding:11px 18px;border-radius:30px;border:2px solid var(--berry,#8a294d);cursor:pointer}
+.sas-ads-yes{background:var(--berry,#8a294d);color:#fff}
+.sas-ads-no{background:transparent;color:var(--berry,#8a294d)}
+.sas-ads-close{position:absolute;top:4px;right:8px;background:none;border:0;font-size:22px;line-height:1;color:var(--muted,#745c59);cursor:pointer;padding:4px}
+.sas-ads-banner button:focus-visible{outline:3px solid #c55a82;outline-offset:3px}
+@media(max-width:600px){.sas-ads-banner{flex-direction:column;align-items:stretch;gap:12px;left:10px;right:10px;bottom:10px;padding:16px}.sas-ads-actions button{flex:1}}
