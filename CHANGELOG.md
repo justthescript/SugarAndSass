@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-07 — theme 2.3.6
+- Hours & Location: the map is now a standard Google Maps embed of the bakery's address (from Bakery Details), which needs no
+  API key. Replaces the commutes map from 2.3.5, which Google blocked because its API key wasn't allowed to load maps.
+- Removed the "Map embed URL" Customizer setting; the map follows the address automatically.
+
 ## 2026-12-07 — theme 2.3.5
 - Hours & Location: new "Map & drive times" section with the embedded Google Maps commutes map, below the address and hours.
 - New Customizer setting (Bakery Details › Map embed URL) to change the map or leave it blank to hide the section.

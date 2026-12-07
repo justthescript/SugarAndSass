@@ -16,11 +16,9 @@
     <p class="note">Holiday hours may vary. Popular flavors can sell out, so order ahead to guarantee your favorites.</p>
   </div>
 </section>
-<?php $map = sas_opt('sas_map_embed_url'); if ($map) : ?>
-<section class="wrap section visit-map" aria-labelledby="visit-map-title"><div class="section-heading"><div><span class="eyebrow">Map &amp; drive times</span><h2 id="visit-map-title">Plan your trip to Sugar &amp; Sass.</h2></div><a class="text-link" href="<?php echo esc_url(sas_maps_url()); ?>" target="_blank" rel="noopener">Open in Google Maps →</a></div>
-  <div class="map-frame"><iframe src="<?php echo esc_url($map); ?>" title="Map and commute times to Sugar &amp; Sass in Crown Point" width="100%" height="100%" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+<section class="wrap section visit-map" aria-labelledby="visit-map-title"><div class="section-heading"><div><span class="eyebrow">Map</span><h2 id="visit-map-title">Plan your trip to Sugar &amp; Sass.</h2></div><a class="text-link" href="<?php echo esc_url(sas_maps_url()); ?>" target="_blank" rel="noopener">Open in Google Maps →</a></div>
+  <div class="map-frame"><iframe src="<?php echo esc_url(sas_map_embed_url()); ?>" title="Map showing Sugar &amp; Sass at <?php echo esc_attr(sas_address_line()); ?>" width="100%" height="100%" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
 </section>
-<?php endif; ?>
 <section class="band"><div class="wrap split"><div><span class="eyebrow">Your treats, your way</span><h2>Stop in, order ahead, or stay home.</h2></div>
   <div><p><strong>Stop in:</strong> see what’s fresh in the case today.</p><p><strong>Order pickup:</strong> pay online and choose a pickup time.</p><p><strong>Delivery:</strong> order through DoorDash.</p><p><strong>Planning a celebration?</strong> <a class="text-link" href="<?php echo esc_url(sas_page_url('large-orders')); ?>">Request a catering quote →</a></p><?php sas_order_buttons(); ?></div></div></section>
 </main><?php get_footer(); ?>
