@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-07 — theme 2.4.0
+- New **Privacy Policy** page at /privacy-policy/, written for what the site actually does: catering request form,
+  cookie-free visit statistics (retention follows the Insights setting), Square/DoorDash ordering, the Google Maps embed,
+  social links, choices and contact. Footer "Privacy Policy" link appears automatically.
+- The page is published and set under Settings › Privacy the first time an administrator opens the dashboard after
+  updating (reuses WordPress's own Privacy Policy draft if there is one).
+- Our Story copy approved by the owners; removed the "placeholder" notes from the READMEs.
+
 ## 2026-12-07 — theme 2.3.6
 - Hours & Location: the map is now a standard Google Maps embed of the bakery's address (from Bakery Details), which needs no
   API key. Replaces the commutes map from 2.3.5, which Google blocked because its API key wasn't allowed to load maps.
